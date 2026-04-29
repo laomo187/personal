@@ -1,0 +1,287 @@
+云原生基础设施专家 / Kubernetes & Sandbox 技术负责人（8年+）
+目标方向：字节 / 阿里 / 腾讯｜云原生基础设施｜容器平台｜Sandbox Runtime｜Serverless｜调度系统
+个人简介
+8 年云原生基础设施研发经验，长期负责 Kubernetes 平台、容器运行时、Sandbox 安全容器、Serverless 资源池、调度系统、存储系统 等核心领域建设，具备从开源社区到大规模商用平台的完整经验。
+兼具：
+	•	深度技术能力：Kubernetes / containerd / Kata Containers / Sandbox Runtime / Linux
+	•	平台架构能力：多租户资源池、调度系统、弹性平台
+	•	性能优化能力：启动时延、调度吞吐、资源利用率
+	•	业务落地能力：支撑头部互联网客户生产上线
+	•	技术影响力：Kubernetes / CSI / Kubeflow 社区贡献者
+
+适合岗位：
+	•	云原生基础设施专家
+	•	容器平台负责人
+	•	Sandbox Runtime 专家
+	•	Serverless 架构师
+	•	Kubernetes 调度/运行时专家
+
+⸻
+
+核心竞争力
+
+一、Kubernetes 专家级能力
+
+深入理解 Kubernetes 核心架构与源码，具备：
+	•	Scheduler / Controller / API Machinery 深度经验
+	•	CRD / Operator 体系设计经验
+	•	CSI / 存储编排经验
+	•	大规模集群性能治理经验
+
+曾获：
+	•	Kubernetes Member
+	•	Kubernetes CSI Approver
+	•	Kubeflow Approver
+
+⸻
+
+二、Sandbox / Runtime 专家（重点）
+
+长期负责 Sandbox 容器与 Serverless 运行时建设，熟悉：
+	•	Pod Sandbox 生命周期管理
+	•	containerd / runc / OCI Runtime
+	•	Kata Containers / 安全容器架构
+	•	Rootfs 加速 / 镜像快照 / 预热体系
+	•	多租户隔离与资源供给体系
+	•	高并发实例创建优化
+
+代表成果：
+	•	Sandbox 启动时延优化至 1 秒内
+	•	高并发弹性场景稳定支撑生产业务
+
+⸻
+
+三、大规模平台性能优化能力
+
+具备系统级性能诊断和优化能力：
+	•	Pod 批量创建吞吐优化
+	•	调度器吞吐优化
+	•	容器启动链路优化
+	•	存储 IO 路径优化
+	•	控制面异步化改造
+
+代表成果：
+	•	Pod 创建速度提升至 1200 Pods/min
+	•	镜像启动时间降低至 10 秒内
+
+⸻
+
+四、成本优化能力
+
+通过调度、存储、资源复用实现显著降本：
+	•	LocalPV 调度体系每年节省 近 2000 万元
+	•	Serverless 融合资源池提升资源利用率
+
+⸻
+
+工作经历
+
+华为技术有限公司
+
+2017.08 - 至今
+
+历任高级工程师 / 技术负责人 / MSL
+
+⸻
+
+一、Serverless 资源底座 Miracle 团队（2023.11 - 至今）
+
+技术负责人（Sandbox / Runtime 方向）
+
+负责新一代 Serverless 容器底座与 Sandbox 平台建设。
+
+⸻
+
+1. Agent Sandbox 平台建设（重点）
+
+参与并主导 Sandbox 核心架构设计：
+	•	Sandbox API 标准化
+	•	资源供给与调度链路设计
+	•	服务预热体系建设
+	•	RootFS 加速体系
+	•	多租户隔离机制
+	•	高并发实例创建链路优化
+
+核心成果：
+	•	Sandbox 端到端启动时延优化至 1 秒内
+	•	大幅提升冷启动体验
+	•	显著提升高并发弹性承载能力
+
+⸻
+
+2. Serverless 平台能力建设
+
+带领团队完成：
+	•	文件存储接入
+	•	对象存储接入
+	•	RootFS 动态扩容
+	•	lxcfs 集成
+	•	事件观测体系建设
+
+支撑客户：
+	•	美团
+	•	去哪儿
+
+⸻
+
+3. 性能专项优化
+
+通过：
+	•	多任务队列拆分
+	•	控制面同步事务异步化
+	•	并发度治理
+	•	创建链路瓶颈优化
+
+实现：
+	•	Pod 创建速度提升至 1200/min
+
+支撑高峰弹性场景。
+
+⸻
+
+二、容器基础设施团队（2021.06 - 2023.10）
+
+高级工程师
+
+负责 Kubernetes 调度、存储与融合资源池建设。
+
+⸻
+
+1. Volcano 调度体系建设
+
+参与 Volcano 早期版本研发：
+	•	支持批处理 / AI 任务调度
+	•	扩展资源调度能力
+	•	推动 Spark Operator / Kubeflow 接入 Volcano
+
+具备调度器源码级经验。
+
+⸻
+
+2. LocalPV 本地盘平台（重点）
+
+主导设计并实现：
+	•	配额控制型 LocalPV
+	•	容量共享型 LocalPV
+	•	生命周期管理体系
+	•	基于存储感知调度策略
+	•	自动扩缩容能力
+
+业务成果：
+	•	年度节省成本 近 2000 万元
+
+⸻
+
+3. 镜像快照加速平台
+
+主导融合池镜像快照系统：
+	•	镜像下载至云盘
+	•	云盘快照复用
+	•	Snapshot 生命周期管理
+	•	快速启动链路建设
+
+成果：
+	•	镜像启动时间缩短至 10 秒内
+	•	提升资源池弹性效率
+
+⸻
+
+三、IEF 智能边缘平台（2019.04 - 2021.05）
+
+架构师 / 核心研发
+
+负责云边协同 Kubernetes 平台建设。
+
+核心工作：
+	•	IEF 与 KubeEdge 架构统一
+	•	GPU / NPU 边缘节点接入
+	•	边缘 K8s API 接入能力
+	•	边缘计费体系设计
+
+性能与可靠性优化：
+	•	云边消息去重
+	•	增量同步机制
+	•	极致轻量化改造
+
+商业成果：
+
+支撑：
+	•	顺丰
+	•	中国铁塔
+	•	中海油
+	•	高速收费站场景
+
+并发布：
+	•	KubeEdge 10 万节点压测报告
+
+⸻
+
+四、云原生开源项目（2017.08 - 2019.03）
+
+Kubernetes / Kubeflow 核心贡献者
+
+累计提交 100+ commits
+
+参与方向：
+	•	Pod Priority & Preemption
+	•	Scheduler 性能优化
+	•	CSI 存储体系
+	•	APIServer 分页能力
+
+⸻
+
+CSI Snapshot（代表作）
+
+主导 Kubernetes external-snapshotter：
+	•	Snapshot API 设计
+	•	CSI 快照标准推动
+	•	核心代码实现并合入社区
+
+获得：
+	•	Kubernetes CSI Approver
+
+⸻
+
+Kubeflow
+
+主导：
+	•	TensorFlow Operator 重构
+	•	MXNet Operator API 设计
+	•	Common Operator 孵化
+
+获得：
+	•	Kubeflow Approver
+
+⸻
+
+教育背景
+
+浙江大学
+
+软件工程 硕士
+
+西北工业大学
+
+软件工程 本科
+
+⸻
+
+技术栈
+
+容器云原生
+
+Kubernetes / Helm / Operator / CRD / CSI / Volcano / KubeEdge
+
+Runtime / Sandbox
+
+containerd / OCI / runc / Kata Containers / Sandbox Runtime
+
+Linux Infra
+
+Namespace / Cgroup / OverlayFS / 存储虚拟化 / 性能调优
+
+荣誉奖项
+	•	华为业务连续性卓越贡献奖
+	•	华为优秀开发者
+	•	华为 BCM 奖项
+	•	全国大学生服务外包竞赛二等奖
